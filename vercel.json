@@ -374,6 +374,51 @@
       "source": "/processing-call",
       "destination": "/processing-call/",
       "permanent": false
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/terms",
+      "destination": "/terms/",
+      "permanent": true
+    },
+    {
+      "source": "/ftc",
+      "destination": "/ftc/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "/privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy/",
+      "destination": "/privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/terms-of-use",
+      "destination": "/terms/",
+      "permanent": true
+    },
+    {
+      "source": "/terms-of-use/",
+      "destination": "/terms/",
+      "permanent": true
+    },
+    {
+      "source": "/disclosure-statement",
+      "destination": "/ftc/",
+      "permanent": true
+    },
+    {
+      "source": "/disclosure-statement/",
+      "destination": "/ftc/",
+      "permanent": true
     }
   ]
 }

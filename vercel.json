@@ -376,54 +376,52 @@
       "permanent": false
     },
     {
-      "source": "/privacy",
-      "destination": "/privacy/",
-      "permanent": true
-    },
-    {
-      "source": "/terms",
-      "destination": "/terms/",
-      "permanent": true
-    },
-    {
-      "source": "/ftc",
-      "destination": "/ftc/",
-      "permanent": true
-    },
-    {
       "source": "/privacy-policy",
-      "destination": "/privacy/",
+      "destination": "/privacy",
       "permanent": true
     },
     {
       "source": "/privacy-policy/",
-      "destination": "/privacy/",
+      "destination": "/privacy",
       "permanent": true
     },
     {
       "source": "/terms-of-use",
-      "destination": "/terms/",
+      "destination": "/terms",
       "permanent": true
     },
     {
       "source": "/terms-of-use/",
-      "destination": "/terms/",
+      "destination": "/terms",
       "permanent": true
     },
     {
       "source": "/disclosure-statement",
-      "destination": "/ftc/",
+      "destination": "/ftc",
       "permanent": true
     },
     {
       "source": "/disclosure-statement/",
-      "destination": "/ftc/",
+      "destination": "/ftc",
       "permanent": true
-    },
+    }
+  ],
+  "rewrites": [
     {
       "source": "/bnb",
-      "destination": "/bnb/",
-      "permanent": false
+      "destination": "/bnb/index.html"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy/index.html"
+    },
+    {
+      "source": "/terms",
+      "destination": "/terms/index.html"
+    },
+    {
+      "source": "/ftc",
+      "destination": "/ftc/index.html"
     }
   ]
 }

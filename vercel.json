@@ -419,6 +419,11 @@
       "source": "/disclosure-statement/",
       "destination": "/ftc/",
       "permanent": true
+    },
+    {
+      "source": "/bnb",
+      "destination": "/bnb/",
+      "permanent": false
     }
   ]
 }

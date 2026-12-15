@@ -404,6 +404,16 @@
       "source": "/disclosure-statement/",
       "destination": "/ftc",
       "permanent": true
+    },
+    {
+      "source": "/discount-ai",
+      "destination": "/etm",
+      "permanent": false
+    },
+    {
+      "source": "/discount-ai/",
+      "destination": "/etm",
+      "permanent": false
     }
   ],
   "rewrites": [
@@ -424,8 +434,8 @@
       "destination": "/ftc/index.html"
     },
     {
-      "source": "/discount-ai",
-      "destination": "/discount-ai/index.html"
+      "source": "/etm",
+      "destination": "/etm/index.html"
     }
   ]
 }

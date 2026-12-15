@@ -436,6 +436,10 @@
     {
       "source": "/etm",
       "destination": "/etm/index.html"
+    },
+    {
+      "source": "/jesse",
+      "destination": "/jesse/index.html"
     }
   ]
 }

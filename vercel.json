@@ -422,6 +422,10 @@
     {
       "source": "/ftc",
       "destination": "/ftc/index.html"
+    },
+    {
+      "source": "/discount-ai",
+      "destination": "/discount-ai/index.html"
     }
   ]
 }

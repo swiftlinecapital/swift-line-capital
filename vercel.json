@@ -414,6 +414,16 @@
       "source": "/discount-ai/",
       "destination": "/etm",
       "permanent": false
+    },
+    {
+      "source": "/daniel",
+      "destination": "https://docs.google.com/spreadsheets/d/1ZlhXjrxHPonZsIvJegYImo8V4Yio79PcK-En0gILHZY/edit?gid=0#gid=0",
+      "permanent": false
+    },
+    {
+      "source": "/daniel/",
+      "destination": "https://docs.google.com/spreadsheets/d/1ZlhXjrxHPonZsIvJegYImo8V4Yio79PcK-En0gILHZY/edit?gid=0#gid=0",
+      "permanent": false
     }
   ],
   "rewrites": [
